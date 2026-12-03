@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,ttf,wav,mp3,ogg
 icon.filename = %(source.dir)s/icon.png
 version = 0.1
-requirements = python3,sdl2,pygame
+requirements = python3==3.10.12,hostpython3==3.10.12,sdl2,pygame
 orientation = landscape
 fullscreen = 1
 android.archs = arm64-v8a
